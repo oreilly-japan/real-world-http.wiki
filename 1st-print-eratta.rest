@@ -1,7 +1,33 @@
 第1刷の正誤表（2刷で修正予定）
 ============================================
 
-2章P62、1行目
+1章 P6、コマンド実行例
+
+誤 :: 
+
+   $ curl --http1.0 http://localhost:18888/greeting
+   <html><body>hello</body></html>
+   GET /greeting HTTP/1.0
+   Host: localhost:18888
+   Connection: close
+   Accept: */*
+   User-Agent: curl/7.52.1
+
+正 ::
+
+   # curlの実行例
+   $ curl --http1.0 http://localhost:18888/greeting
+   <html><body>hello</body></html>
+
+   # サーバー側のログ
+   GET /greeting HTTP/1.0
+   Host: localhost:18888
+   Connection: close
+   Accept: */*
+   User-Agent: curl/7.52.1
+
+
+2章 P62、1行目
    誤：robot.txt
 
    正：robots.txt
