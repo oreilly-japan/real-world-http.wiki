@@ -3,6 +3,24 @@
 
 お気づきの点がございましたら `こちら <https://www.oreilly.co.jp/feedback/>`_ からお願いします。
 
+1章 P2 表1-1
+----------------------------------------------------
+
+誤 
+   Request for Comment
+正
+   Request for Comment\ **s**
+
+※次のP33行目も同様。
+
+1章 P11 2行目
+----------------------------------------------------
+
+誤 
+   （Basic/Digest/Barear）
+正
+   （Basic/Digest/\ **Bearer**\ ）
+
 1章 P15 HTML内
 ----------------------------------------------------
 
@@ -17,7 +35,7 @@
    <img src="/cgi-bin/counter.cgi">
 
 
-1章 P6、コマンド実行例
+1章 P6 コマンド実行例
 ----------------------------------------------------
 
 誤 
@@ -46,14 +64,14 @@
       User-Agent: curl/7.52.1
 
 
-2章 P62、1行目
+2章 P62 1行目
 ----------------------------------------------------
 
 誤
    robot.txt
 
 正
-   robots.txt
+   robot\ **s**\ .txt
 
 
 
@@ -63,7 +81,7 @@
 誤
    Conrent-Type ヘッダー
 正
-   Content-Type ヘッダー
+   Con\ **t**\ ent-Type ヘッダー
 
 
 2章 P35 2.4.1 Acceptヘッダの例
@@ -72,7 +90,7 @@
 誤 
    ::
 
-   Accept: accept:text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+   Accept: \ **accept:**\ text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
 
 正
    ::
@@ -84,7 +102,7 @@ text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
 ----------------------------------------------------
 
 誤
-   Longjam攻撃
+   Lo\ **n**\ gjam攻撃
 正
    Logjam攻撃
 
@@ -93,4 +111,4 @@ text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
 誤
    Longam攻撃
 正
-   Logjam攻撃
+   Log\ **j**\ am攻撃
