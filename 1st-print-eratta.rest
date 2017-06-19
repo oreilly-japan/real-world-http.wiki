@@ -71,6 +71,33 @@
 
    <img src="/cgi-bin/counter.cgi">
 
+2章 P39 handler関数2行目
+----------------------------------------------------
+
+誤 
+   ::
+
+    w.Header.Add("Set-Cookie", "VISIT=TRUE")
+
+正
+   ::
+
+    w.Header().Add("Set-Cookie", "VISIT=TRUE")
+
+2章 P43 例2-2
+----------------------------------------------------
+
+誤 
+   ::
+
+   "github.com/k0kibun/pp"
+
+正
+   ::
+
+   "github.com/k0kubun/pp"
+
+※次のページ下から14行目も同様。
 
 2章 P62 1行目
 ----------------------------------------------------
@@ -120,3 +147,12 @@ text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
    Longam攻撃
 正
    Log\ **j**\ am攻撃
+
+5章 P129 4行目
+----------------------------------------------------
+
+誤
+   WHATNG
+
+正
+   WHATWG
