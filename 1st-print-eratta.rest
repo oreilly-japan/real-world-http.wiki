@@ -156,3 +156,12 @@ text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
 
 正
    WHATWG
+
+
+7章 p212 7.5.6.1 SCTP 1行目
+----------------------------------------------------
+
+誤
+   データチャンネルは\ **TDLS**
+正
+   データチャンネルは\ **DTLS**
