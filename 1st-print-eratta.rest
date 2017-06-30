@@ -71,45 +71,6 @@
 
    <img src="/cgi-bin/counter.cgi">
 
-2章 P39 handler関数2行目
-----------------------------------------------------
-
-誤 
-   ::
-
-    w.Header.Add("Set-Cookie", "VISIT=TRUE")
-
-正
-   ::
-
-    w.Header().Add("Set-Cookie", "VISIT=TRUE")
-
-2章 P43 例2-2
-----------------------------------------------------
-
-誤 
-   ::
-
-   "github.com/k0kibun/pp"
-
-正
-   ::
-
-   "github.com/k0kubun/pp"
-
-※次のページ下から14行目も同様。
-
-2章 P62 1行目
-----------------------------------------------------
-
-誤
-   robot.txt
-
-正
-   robot\ **s**\ .txt
-
-
-
 2章 P34 表2-1
 ----------------------------------------------------
 
@@ -125,13 +86,50 @@
 誤 
    ::
 
-   Accept: \ **accept:**\ text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+      Accept: accept:text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
 
 正
    ::
 
-   Accept:
-text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+      Accept: text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
+
+2章 P39 handler関数2行目
+----------------------------------------------------
+
+誤 
+   ::
+
+       w.Header.Add("Set-Cookie", "VISIT=TRUE")
+
+正
+   ::
+
+       w.Header().Add("Set-Cookie", "VISIT=TRUE")
+
+2章 P43 例2-2
+----------------------------------------------------
+
+誤 
+   ::
+
+      "github.com/k0kibun/pp"
+
+正
+   ::
+
+      "github.com/k0kubun/pp"
+
+※次のページ下から14行目も同様。
+
+2章 P62 1行目
+----------------------------------------------------
+
+誤
+   robot.txt
+
+正
+   robot\ **s**\ .txt
+
 
 4章 P101
 ----------------------------------------------------
@@ -140,6 +138,31 @@ text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8
    Lo\ **n**\ gjam攻撃
 正
    Logjam攻撃
+
+4章 P103 例4-1 6行目
+----------------------------------------------------
+
+誤
+   ::
+
+      key := make([]byte, 32)
+      io.ReadFull(rand.Reader, souceData)
+
+正
+   ::
+
+      key := make([]byte, 32)
+      io.ReadFull(rand.Reader, key)
+
+4章 P103 例4-1 の次の行
+----------------------------------------------------
+
+誤
+   次のように実行します。
+正
+   このコードをencrypt_test.goという名前で保存して、次のように実行します。
+
+※go testで実行するには、ファイル名が*_test.goという形式でなければなりません。
 
 索引 P333  
 ----------------------------------------------------
