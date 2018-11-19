@@ -22,6 +22,24 @@
 正
    レスポンスとして返ってきたコンテンツのバイト数
 
+2章 P33 冒頭のcurlコマンド
+----------------------------------------------------
+
+誤
+   ::
+
+   $ curl --http1.0 -F attachment-file@test.txt
+   $ curl --http1.0 -F "attachment-file@test.txt;type=text/html"
+   $ curl --http1.0 -F "attachment-file@test.txt;filename=sample.txt"
+
+正
+   ::
+
+   $ curl --http1.0 -F attachment-file=@test.txt http://localhost:18888
+   $ curl --http1.0 -F "attachment-file=@test.txt;type=text/html" http://localhost:18888
+   $ curl --http1.0 -F "attachment-file=@test.txt;filename=sample.txt"  http://localhost:18888
+
+
 2章 P34 例2-1
 ----------------------------------------------------
 
